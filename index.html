@@ -13,12 +13,13 @@ body{margin:0;background:#ffffff;color:#15171c;font-family:Inter,system-ui,sans-
 a{color:#2f6bff}a:hover{color:#1d4fd1}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
 .btn:focus-visible{outline:3px solid #ff5a4e;outline-offset:3px}
-@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)!important}.cols3{grid-template-columns:minmax(0,1fr)!important}.cols2{grid-template-columns:minmax(0,1fr)!important}.nav-links{display:none!important}}
+@media (max-width:760px){.brief-form{grid-template-columns:minmax(0,1fr)!important}.hero-grid{grid-template-columns:minmax(0,1fr)!important}.cols3{grid-template-columns:minmax(0,1fr)!important}.cols2{grid-template-columns:minmax(0,1fr)!important}.nav-links{display:none!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @keyframes play{from{left:8%}to{left:92%}}
 
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}body{overflow-x:clip}
 summary::-webkit-details-marker{display:none}details[open] summary span{transform:rotate(45deg)}summary:focus-visible{outline:3px solid #2f6bff;outline-offset:2px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2f6bff;outline-offset:1px}
 </style>
 </head>
 <body>
@@ -31,6 +32,7 @@ summary::-webkit-details-marker{display:none}details[open] summary span{transfor
 <a href="#work" style="color:#cfd3dc;text-decoration:none">Work</a>
 <a href="#services" style="color:#cfd3dc;text-decoration:none">Services</a>
 <a href="#process" style="color:#cfd3dc;text-decoration:none">How it works</a>
+<a href="#brief" style="color:#cfd3dc;text-decoration:none">Start a project</a>
 <a href="#faq" style="color:#cfd3dc;text-decoration:none">FAQ</a>
 <a href="#contact" style="color:#cfd3dc;text-decoration:none">Contact</a>
 </div>
@@ -197,6 +199,39 @@ summary::-webkit-details-marker{display:none}details[open] summary span{transfor
 </div>
 </section>
 
+<section id="brief" style="padding:clamp(48px,6vw,96px) max(5vw,16px)">
+<div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:40px;line-height:1.08">Start your project</h2>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#4d5361;max-width:680px">Tell me what you are making and the feel you are after. The more you share about your style, the closer the first cut will be. I will reply within a day with any questions and a fixed price.</p>
+<form action="https://formsubmit.co/charlieeditor47@gmail.com" method="POST" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px" class="brief-form">
+<input type="hidden" name="_subject" value="New client brief from charliewaltoneditor.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://charliewaltoneditor.com/thanks.html">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Your name <span aria-hidden="true" style="color:#c0392b">*</span></span><input type="text" name="Name" required style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Email <span aria-hidden="true" style="color:#c0392b">*</span></span><input type="email" name="Email" required style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Your channel or brand<span style="font-weight:400;color:#4d5361;font-size:14px">A link to your YouTube, Instagram or website</span></span><input type="text" name="Channel or brand" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Type of video <span aria-hidden="true" style="color:#c0392b">*</span></span><select name="Type of video" required style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"><option value="">Choose one</option><option>YouTube documentary</option><option>Music video</option><option>Social ad or UGC</option><option>Event or tribute</option><option>Something else</option></select></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Finished length<span style="font-weight:400;color:#4d5361;font-size:14px">For example 10 to 12 minutes, or 3 cuts of 30 seconds</span></span><input type="text" name="Finished length" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Where it will be posted<span style="font-weight:400;color:#4d5361;font-size:14px">YouTube, TikTok, Instagram, a big screen…</span></span><input type="text" name="Platform" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Deadline</span><input type="date" name="Deadline" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Budget</span><select name="Budget" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"><option value="">Choose one</option><option>Under $100</option><option>$100 to $250</option><option>$250 to $500</option><option>$500 to $1,000</option><option>Over $1,000</option><option>Not sure yet</option></select></label>
+<label style="grid-column:1 / -1"><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Describe the style in 3 words <span aria-hidden="true" style="color:#c0392b">*</span><span style="font-weight:400;color:#4d5361;font-size:14px">For example: dark, tense, cinematic</span></span><input type="text" name="Style in 3 words" required style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label style="grid-column:1 / -1"><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Videos you love the look of<span style="font-weight:400;color:#4d5361;font-size:14px">Paste links and say what you like about each one</span></span><textarea name="Reference videos" style="width:100%;min-height:96px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box;resize:vertical"></textarea></label>
+<label style="grid-column:1 / -1"><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Anything you do not want<span style="font-weight:400;color:#4d5361;font-size:14px">Styles, effects or music you dislike</span></span><textarea name="Avoid" style="width:100%;min-height:96px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box;resize:vertical"></textarea></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Music</span><select name="Music" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"><option value="">Choose one</option><option>I will supply the music</option><option>Please choose music for me</option><option>No music needed</option><option>Not sure yet</option></select></label>
+<label><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Captions or subtitles</span><select name="Captions" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"><option value="">Choose one</option><option>Yes, styled captions</option><option>Yes, simple subtitles</option><option>No captions</option></select></label>
+<label style="grid-column:1 / -1"><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Link to your footage<span style="font-weight:400;color:#4d5361;font-size:14px">Google Drive, Dropbox or WeTransfer. You can send this later.</span></span><input type="text" name="Footage link" style="width:100%;min-height:48px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box"></label>
+<label style="grid-column:1 / -1"><span style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:#15171c">Anything else I should know</span><textarea name="Notes" style="width:100%;min-height:96px;padding:12px 14px;border:1px solid #cfd5e0;border-radius:10px;font:16px Inter,system-ui,sans-serif;background:#ffffff;color:#15171c;box-sizing:border-box;resize:vertical"></textarea></label>
+<div style="grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+<button type="submit" class="btn" style="background:#2f6bff;color:#ffffff;border:0;cursor:pointer;font-family:Inter,system-ui,sans-serif">Send my brief</button>
+<span style="font-size:14px;color:#4d5361">Fields marked * are required.</span>
+</div>
+</form>
+</div>
+</section>
+
 <section id="faq" style="background:#f3f5f9;padding:clamp(48px,6vw,96px) max(5vw,16px)">
 <div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
 <h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:40px;line-height:1.08">Questions</h2>
@@ -240,7 +275,7 @@ summary::-webkit-details-marker{display:none}details[open] summary span{transfor
 <section id="contact" style="background:#2f6bff;color:#ffffff;padding:clamp(48px,6vw,88px) max(5vw,16px)">
 <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
 <h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.06;max-width:760px">Got footage sitting on a drive? Let's turn it into something people finish watching.</h2>
-<p style="margin:0;font-size:17px;line-height:1.6;max-width:620px">Message me with your brief and a link to your files. I'll reply with questions to pin down the look and feel, then a fixed price and delivery time.</p>
+<p style="margin:0;font-size:17px;line-height:1.6;max-width:620px">Fill in the project form above, or message me with your brief and a link to your files. I'll reply with questions to pin down the look and feel, then a fixed price and delivery time.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
 <a class="btn" href="https://www.upwork.com/freelancers/~010c077204498159fe" target="_blank" rel="noopener" style="background:#ffffff;color:#1d4fd1">Hire me on Upwork</a>
 <span style="font-size:16px;font-weight:600">or email <a href="mailto:charlieeditor47@gmail.com" style="color:#ffffff">charlieeditor47@gmail.com</a></span>
