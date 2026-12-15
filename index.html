@@ -472,5 +472,22 @@ html{scroll-padding-top:84px}
   },{passive:true});
 })();
 </script>
+<script>
+(function(){
+  var forms=document.querySelectorAll('form[action*="formsubmit.co"]');
+  function reset(){forms.forEach(function(f){var b=f.querySelector('button[type=submit]');if(b&&b.dataset.label){b.disabled=false;b.textContent=b.dataset.label;b.style.opacity='';}var n=f.querySelector('.sending-note');if(n)n.remove();});}
+  forms.forEach(function(f){
+    f.addEventListener('submit',function(){
+      var b=f.querySelector('button[type=submit]');if(!b)return;
+      b.dataset.label=b.textContent;b.disabled=true;b.textContent='Sending…';b.style.opacity='.75';
+      var n=document.createElement('span');n.className='sending-note';n.setAttribute('role','status');
+      n.textContent='This can take up to 30 seconds. Please keep this page open.';
+      n.style.cssText='font-size:14px;font-weight:600;color:'+(f.closest('#website-brief')?'#34c77b':'#2f6bff');
+      b.parentNode.appendChild(n);
+    });
+  });
+  window.addEventListener('pageshow',function(e){if(e.persisted)reset();});
+})();
+</script>
 </body>
 </html>
